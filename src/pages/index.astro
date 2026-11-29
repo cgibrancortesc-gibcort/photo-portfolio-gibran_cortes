@@ -4,7 +4,17 @@ import { sitio, secciones } from '../data/sitio';
 ---
 <Base>
   <h1>{sitio.lema}</h1>
-  <ul>
+  <ul aria-label="Galerías">
     {secciones.map((s) => <li><a href={`/${s.slug}/`}>{s.titulo}</a></li>)}
   </ul>
+  {/* Separado de las galerías: no es una sección de fotografía */}
+  <p class="contacto"><a href="/contacto/">Contacto</a></p>
 </Base>
+
+<style>
+  .contacto {
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid #333;
+  }
+</style>

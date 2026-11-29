@@ -18,8 +18,10 @@ const version = process.env.GITHUB_SHA ?? 'local';
   <body>
     <header>
       <a class="marca" href="/">{sitio.nombre}</a>
-      <nav>
+      <nav aria-label="Principal">
         {secciones.map((s) => <a href={`/${s.slug}/`}>{s.titulo}</a>)}
+        {/* Separado de las galerías: no es una sección de fotografía */}
+        <a class="nav-contacto" href="/contacto/">Contacto</a>
       </nav>
     </header>
     <main><slot /></main>
@@ -37,5 +39,6 @@ const version = process.env.GITHUB_SHA ?? 'local';
   header a { text-decoration: none; }
   header a:hover { text-decoration: underline; }
   .marca { font-weight: 700; }
+  .nav-contacto { padding-left: 1rem; border-left: 1px solid #555; }
   footer { color: #999; font-size: .85rem; }
 </style>

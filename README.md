@@ -1,7 +1,8 @@
 # Portafolio fotográfico
 
-Sitio de fotografía de danza, retrato y comercial de alimentos, construido con
-Astro y preparado para operarse con prácticas de SRE.
+Sitio de fotografía de danza, retrato y comercial de alimentos, con página de
+contacto (WhatsApp, Instagram y correo), construido con Astro y preparado para
+operarse con prácticas de SRE.
 
 ## Arquitectura
 - **Astro:** sitio estático
@@ -24,6 +25,10 @@ Astro y preparado para operarse con prácticas de SRE.
 - **Privacidad de las fotos:** el procesamiento elimina el GPS y el resto de los
   metadatos originales; el pipeline rechaza fotos con datos GPS.
 - **Presupuesto de imagen:** máximo 2400 px por lado y 1.5 MB por foto.
+- **Datos de contacto en un solo lugar:** viven en `src/data/sitio.ts` y se
+  validan al compilar; un dato mal escrito rompe el build, no el sitio publicado.
+- **Íconos sin dependencias:** SVG en línea de Simple Icons (CC0), sin peticiones
+  externas ni rastreadores.
 
 ## Uso local
     nvm use
