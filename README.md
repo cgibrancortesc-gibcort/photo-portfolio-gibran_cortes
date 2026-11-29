@@ -34,8 +34,8 @@ La puesta en marcha completa y el simulacro de rollback están en
 [docs/FASE1.md](docs/FASE1.md).
 
 ## Estado y siguientes pasos
-- [ ] Compilación verificada
-- [ ] Primer despliegue
+- [x] Compilación verificada (local y en CI)
+- [x] Primer despliegue (pipeline de `main` con smoke test en verde)
 - [ ] Simulacro de rollback
 - [ ] Monitoreo y SLOs
 - [ ] Infraestructura como código con Terraform
