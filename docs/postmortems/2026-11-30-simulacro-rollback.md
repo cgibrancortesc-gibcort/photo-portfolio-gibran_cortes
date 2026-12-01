@@ -151,10 +151,10 @@ mirando el pipeline.
 
 | # | Acción | Prioridad | Estado |
 |---|---|---|---|
-| 1 | Correr el smoke test sin búfer (`python -u` en el workflow o `flush=True` en el script) para ver cada intento en vivo | Alta | Pendiente |
-| 2 | Agregar `--message` con el SHA del commit a `wrangler deploy`, para saber qué publicó cada despliegue | Media | Pendiente |
+| 1 | Correr el smoke test sin búfer (`python -u` en el workflow o `flush=True` en el script) para ver cada intento en vivo | Alta | Hecha (rama `ci/acciones-postmortem`) |
+| 2 | Agregar `--message` con el SHA del commit a `wrangler deploy`, para saber qué publicó cada despliegue | Media | Hecha (rama `ci/acciones-postmortem`) |
 | 3 | Correr el smoke test contra la vista previa en los PR, para detectar fallas antes del merge | Media | Pendiente (fase 3) |
-| 4 | Documentar en `docs/FASE1.md` que el revert debe hacerse de inmediato y que no se integra nada entre el simulacro y el revert | Baja | Pendiente |
+| 4 | Documentar en `docs/FASE1.md` que el revert debe hacerse de inmediato y que no se integra nada entre el simulacro y el revert | Baja | Hecha (rama `ci/acciones-postmortem`) |
 | 5 | Repetir el simulacro tras cambios grandes al pipeline (por ejemplo, al separar CI y despliegue) | Baja | Pendiente |
 | 6 | Actualizar `gh` a una versión reciente | Baja | Pendiente |
 

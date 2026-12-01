@@ -63,3 +63,16 @@ ocurrido: es tu primer postmortem.
 
 Nota: tras un rollback, `main` sigue conteniendo el cambio defectuoso.
 Corrígelo o reviértelo con un nuevo PR.
+
+Lecciones del primer simulacro (30 nov 2026):
+- **Anota antes** el ID de la versión activa (`npx wrangler deployments status`)
+  para comprobar después que el rollback volvió a esa misma versión.
+- **El PR del simulacro saldrá en verde:** en PR no corre el smoke test.
+- **El run de `main` debe terminar en rojo**, con "Rollback" en verde.
+- **Revierte de inmediato** con `git revert -m 1 <commit del merge>` en una
+  rama nueva. No integres nada más entre el simulacro y el revert: mientras la
+  ruta falsa siga en `main`, todo merge se despliega y se revierte solo.
+- **Repite el simulacro** tras cambios grandes al pipeline.
+
+Postmortem: [español](postmortems/2026-11-30-simulacro-rollback.md) ·
+[inglés](postmortems/2026-11-30-rollback-drill.en.md).

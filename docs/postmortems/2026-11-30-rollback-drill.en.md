@@ -150,10 +150,10 @@ the pipeline.
 
 | # | Action | Priority | Status |
 |---|---|---|---|
-| 1 | Run the smoke test unbuffered (`python -u` in the workflow or `flush=True` in the script) to see each attempt live | High | Open |
-| 2 | Add `--message` with the commit SHA to `wrangler deploy`, to know what each deploy published | Medium | Open |
+| 1 | Run the smoke test unbuffered (`python -u` in the workflow or `flush=True` in the script) to see each attempt live | High | Done (branch `ci/acciones-postmortem`) |
+| 2 | Add `--message` with the commit SHA to `wrangler deploy`, to know what each deploy published | Medium | Done (branch `ci/acciones-postmortem`) |
 | 3 | Run the smoke test against the PR preview, to catch failures before merging | Medium | Open (phase 3) |
-| 4 | Document in `docs/FASE1.md` that the revert must happen right away and nothing should be merged between the drill and the revert | Low | Open |
+| 4 | Document in `docs/FASE1.md` that the revert must happen right away and nothing should be merged between the drill and the revert | Low | Done (branch `ci/acciones-postmortem`) |
 | 5 | Repeat the drill after major pipeline changes (e.g., when splitting CI and deploy) | Low | Open |
 | 6 | Upgrade `gh` to a recent version | Low | Open |
 
