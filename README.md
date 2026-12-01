@@ -25,6 +25,10 @@ operarse con prácticas de SRE.
 - **Privacidad de las fotos:** el procesamiento elimina el GPS y el resto de los
   metadatos originales; el pipeline rechaza fotos con datos GPS.
 - **Presupuesto de imagen:** máximo 2400 px por lado y 1.5 MB por foto.
+- **Smoke test que distingue fallas:** un error HTTP repetido en 3 intentos
+  seguidos (~20 s) provoca rollback; si una ruta aún sirve el commit anterior,
+  se espera hasta 120 s a que la versión nueva llegue a todos los servidores.
+  Así se evitan rollbacks falsos sin retrasar la detección de fallas reales.
 - **Datos de contacto en un solo lugar:** viven en `src/data/sitio.ts` y se
   validan al compilar; un dato mal escrito rompe el build, no el sitio publicado.
 - **Íconos sin dependencias:** SVG en línea de Simple Icons (CC0), sin peticiones
