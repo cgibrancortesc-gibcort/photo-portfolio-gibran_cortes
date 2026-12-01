@@ -74,5 +74,17 @@ Lecciones del primer simulacro (30 nov 2026):
   ruta falsa siga en `main`, todo merge se despliega y se revierte solo.
 - **Repite el simulacro** tras cambios grandes al pipeline.
 
-Postmortem: [español](postmortems/2026-11-30-simulacro-rollback.md) ·
-[inglés](postmortems/2026-11-30-rollback-drill.en.md).
+Cierre del simulacro (segundo simulacro, 30 nov 2026). No lo des por terminado
+hasta comprobar las tres cosas:
+
+    gh pr list --state all --limit 2          # el PR del revert dice MERGED, no CLOSED
+    git fetch && git show origin/main:scripts/smoke_test.py | grep -c simulacro   # debe dar 0
+    gh run list --branch main --limit 1       # el run del revert está en verde
+
+El PR del revert puede cerrarse sin merge si se borra su rama antes de
+integrarla. Desde el 30 nov 2026 el repo borra las ramas solo después del merge.
+
+Postmortems: primer simulacro ([español](postmortems/2026-11-30-simulacro-rollback.md) ·
+[inglés](postmortems/2026-11-30-rollback-drill.en.md)), segundo simulacro
+([español](postmortems/2026-11-30-simulacro-rollback-2.md) ·
+[inglés](postmortems/2026-11-30-rollback-drill-2.en.md)).

@@ -156,7 +156,7 @@ the pipeline.
 | 3 | Run the smoke test against the PR preview, to catch failures before merging | Medium | Open (phase 3) |
 | 4 | Document in `docs/FASE1.md` that the revert must happen right away and nothing should be merged between the drill and the revert | Low | Done (PR #11) |
 | 5 | Repeat the drill after major pipeline changes (e.g., when splitting CI and deploy) | Low | Done ([drill 2](2026-11-30-rollback-drill-2.en.md)) |
-| 6 | Upgrade `gh` to a recent version | Low | Open |
+| 6 | Upgrade `gh` to a recent version | Low | Done (Nov 30, 2026): gh 2.106.0 |
 
 ## Lessons learned
 

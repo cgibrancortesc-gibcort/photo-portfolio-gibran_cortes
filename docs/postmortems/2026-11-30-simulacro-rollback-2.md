@@ -120,10 +120,10 @@ La detección restante (24 s) es casi toda espera deliberada: 3 intentos con
 
 | # | Acción | Prioridad | Estado |
 |---|---|---|---|
-| 1 | Proteger `main` con una regla de rama: cambios solo por PR y con el check `sitio` en verde | Media | Pendiente |
-| 2 | Agregar a `docs/FASE1.md` una verificación de cierre: el revert está en `main` (`git show origin/main:scripts/smoke_test.py` sin `/simulacro/`) y su run está en verde | Baja | Pendiente |
+| 1 | Proteger `main` con una regla de rama: cambios solo por PR y con el check `sitio` en verde | Media | Hecha (30 nov 2026) |
+| 2 | Agregar a `docs/FASE1.md` una verificación de cierre: el revert está en `main` (`git show origin/main:scripts/smoke_test.py` sin `/simulacro/`) y su run está en verde | Baja | Hecha (PR de `docs/proteger-main`) |
 | 3 | Valorar bajar la espera entre intentos a 5 s (detección ~12 s) a cambio de más peticiones | Baja | Pendiente |
-| 4 | Pendientes del primer postmortem: smoke test contra la vista previa (fase 3) y actualizar `gh` | — | Pendiente |
+| 4 | Pendiente del primer postmortem: smoke test contra la vista previa (fase 3); `gh` ya actualizado | — | Pendiente |
 
 ## Lecciones
 

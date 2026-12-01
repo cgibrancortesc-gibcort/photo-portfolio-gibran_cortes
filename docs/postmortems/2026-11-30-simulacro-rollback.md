@@ -157,7 +157,7 @@ mirando el pipeline.
 | 3 | Correr el smoke test contra la vista previa en los PR, para detectar fallas antes del merge | Media | Pendiente (fase 3) |
 | 4 | Documentar en `docs/FASE1.md` que el revert debe hacerse de inmediato y que no se integra nada entre el simulacro y el revert | Baja | Hecha (PR #11) |
 | 5 | Repetir el simulacro tras cambios grandes al pipeline (por ejemplo, al separar CI y despliegue) | Baja | Hecha ([simulacro 2](2026-11-30-simulacro-rollback-2.md)) |
-| 6 | Actualizar `gh` a una versión reciente | Baja | Pendiente |
+| 6 | Actualizar `gh` a una versión reciente | Baja | Hecha (30 nov 2026): gh 2.106.0 |
 
 ## Lecciones
 

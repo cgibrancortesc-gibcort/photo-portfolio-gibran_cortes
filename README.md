@@ -29,6 +29,9 @@ operarse con prácticas de SRE.
   seguidos (~20 s) provoca rollback; si una ruta aún sirve el commit anterior,
   se espera hasta 120 s a que la versión nueva llegue a todos los servidores.
   Así se evitan rollbacks falsos sin retrasar la detección de fallas reales.
+- **`main` protegida:** solo se integra por PR, con el check `sitio` en verde y
+  la rama al día con `main`; sin force push, sin borrado y sin excepciones. Las
+  ramas se borran solas después del merge.
 - **Datos de contacto en un solo lugar:** viven en `src/data/sitio.ts` y se
   validan al compilar; un dato mal escrito rompe el build, no el sitio publicado.
 - **Íconos sin dependencias:** SVG en línea de Simple Icons (CC0), sin peticiones
