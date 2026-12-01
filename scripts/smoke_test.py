@@ -15,7 +15,6 @@ RUTAS = {
     "/retrato/": 200,
     "/comercial-alimentos/": 200,
     "/contacto/": 200,
-    "/simulacro/": 200,  # SIMULACRO: ruta inexistente a propósito; quitar al terminar
     "/no-existe-smoke-test/": 404,
 }
 
