@@ -81,14 +81,16 @@ jobs:
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: deploy
+          # El mensaje deja en Cloudflare qué commit publicó cada versión (postmortem 2026-11-30)
+          command: deploy --message "Despliegue de main ${{ github.sha }}"
 
       - name: Smoke test
         id: smoke
         if: steps.deploy.outcome == 'success'
         env:
           URL: ${{ vars.SITE_URL || steps.deploy.outputs.deployment-url }}
-        run: python scripts/smoke_test.py "$URL" --sha "$GITHUB_SHA"
+        # -u: sin búfer, para ver cada intento en el log en vivo (postmortem 2026-11-30)
+        run: python -u scripts/smoke_test.py "$URL" --sha "$GITHUB_SHA"
 
       - name: Rollback
         if: failure() && steps.smoke.outcome == 'failure' && steps.previa.outputs.id != ''
