@@ -1,6 +1,7 @@
 # Postmortem: automated rollback drill
 
-[Versión en español](2026-11-30-simulacro-rollback.md)
+[Versión en español](2026-11-30-simulacro-rollback.md) ·
+[Second drill](2026-11-30-rollback-drill-2.en.md)
 
 | | |
 |---|---|
@@ -150,11 +151,11 @@ the pipeline.
 
 | # | Action | Priority | Status |
 |---|---|---|---|
-| 1 | Run the smoke test unbuffered (`python -u` in the workflow or `flush=True` in the script) to see each attempt live | High | Done (branch `ci/acciones-postmortem`) |
-| 2 | Add `--message` with the commit SHA to `wrangler deploy`, to know what each deploy published | Medium | Done (branch `ci/acciones-postmortem`) |
+| 1 | Run the smoke test unbuffered (`python -u` in the workflow or `flush=True` in the script) to see each attempt live | High | Done (PR #11) |
+| 2 | Add `--message` with the commit SHA to `wrangler deploy`, to know what each deploy published | Medium | Done (PR #11) |
 | 3 | Run the smoke test against the PR preview, to catch failures before merging | Medium | Open (phase 3) |
-| 4 | Document in `docs/FASE1.md` that the revert must happen right away and nothing should be merged between the drill and the revert | Low | Done (branch `ci/acciones-postmortem`) |
-| 5 | Repeat the drill after major pipeline changes (e.g., when splitting CI and deploy) | Low | Open |
+| 4 | Document in `docs/FASE1.md` that the revert must happen right away and nothing should be merged between the drill and the revert | Low | Done (PR #11) |
+| 5 | Repeat the drill after major pipeline changes (e.g., when splitting CI and deploy) | Low | Done ([drill 2](2026-11-30-rollback-drill-2.en.md)) |
 | 6 | Upgrade `gh` to a recent version | Low | Open |
 
 ## Lessons learned

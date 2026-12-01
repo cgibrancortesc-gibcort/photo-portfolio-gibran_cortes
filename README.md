@@ -49,5 +49,8 @@ La puesta en marcha completa y el simulacro de rollback están en
 - [x] Simulacro de rollback (30 nov 2026: detección en 55 s, recuperación en
       58 s; postmortem en [español](docs/postmortems/2026-11-30-simulacro-rollback.md)
       y [inglés](docs/postmortems/2026-11-30-rollback-drill.en.md))
+- [x] Segundo simulacro tras las mejoras (detección en 24 s, recuperación en
+      28 s; postmortem en [español](docs/postmortems/2026-11-30-simulacro-rollback-2.md)
+      y [inglés](docs/postmortems/2026-11-30-rollback-drill-2.en.md))
 - [ ] Monitoreo y SLOs
 - [ ] Infraestructura como código con Terraform
