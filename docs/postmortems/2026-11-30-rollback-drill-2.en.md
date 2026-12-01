@@ -121,10 +121,10 @@ attempts, 10 s apart, so a one-off network error is not mistaken for a failure.
 
 | # | Action | Priority | Status |
 |---|---|---|---|
-| 1 | Protect `main` with a branch rule: changes only through PRs, with the `sitio` check green | Medium | Open |
-| 2 | Add a close-out check to `docs/FASE1.md`: the revert is on `main` (`git show origin/main:scripts/smoke_test.py` without `/simulacro/`) and its run is green | Low | Open |
+| 1 | Protect `main` with a branch rule: changes only through PRs, with the `sitio` check green | Medium | Done (Nov 30, 2026) |
+| 2 | Add a close-out check to `docs/FASE1.md`: the revert is on `main` (`git show origin/main:scripts/smoke_test.py` without `/simulacro/`) and its run is green | Low | Done (PR from `docs/proteger-main`) |
 | 3 | Consider lowering the wait between attempts to 5 s (~12 s detection) at the cost of more requests | Low | Open |
-| 4 | Still open from the first postmortem: smoke test against the PR preview (phase 3) and upgrading `gh` | — | Open |
+| 4 | Still open from the first postmortem: smoke test against the PR preview (phase 3); `gh` already upgraded | — | Open |
 
 ## Lessons learned
 
