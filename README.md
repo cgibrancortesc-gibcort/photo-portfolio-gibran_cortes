@@ -36,11 +36,14 @@ operarse con prácticas de SRE.
     npm run dev
 
 La puesta en marcha completa y el simulacro de rollback están en
-[docs/FASE1.md](docs/FASE1.md).
+[docs/FASE1.md](docs/FASE1.md). Los postmortems están en
+[docs/postmortems/](docs/postmortems/).
 
 ## Estado y siguientes pasos
 - [x] Compilación verificada (local y en CI)
 - [x] Primer despliegue (pipeline de `main` con smoke test en verde)
-- [ ] Simulacro de rollback
+- [x] Simulacro de rollback (30 nov 2026: detección en 55 s, recuperación en
+      58 s; postmortem en [español](docs/postmortems/2026-11-30-simulacro-rollback.md)
+      y [inglés](docs/postmortems/2026-11-30-rollback-drill.en.md))
 - [ ] Monitoreo y SLOs
 - [ ] Infraestructura como código con Terraform
