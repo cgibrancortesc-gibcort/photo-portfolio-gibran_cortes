@@ -55,5 +55,14 @@ La puesta en marcha completa y el simulacro de rollback están en
 - [x] Segundo simulacro tras las mejoras (detección en 24 s, recuperación en
       28 s; postmortem en [español](docs/postmortems/2026-11-30-simulacro-rollback-2.md)
       y [inglés](docs/postmortems/2026-11-30-rollback-drill-2.en.md))
-- [ ] Monitoreo y SLOs
-- [ ] Infraestructura como código con Terraform
+
+Plan completo por fases, con alcance y criterio de terminado: [docs/FASES.md](docs/FASES.md).
+
+- [x] Fase 1: puesta en marcha (sitio, CI/CD, smoke test, rollback y simulacros)
+- [ ] Fase 2: observabilidad (SLIs, SLOs, monitoreo sintético, alertas y métricas DORA)
+- [ ] Fase 3: presentación (animaciones, "Sobre mí", "Videos")
+- [ ] Fase 4: Terraform y replicabilidad
+- [ ] Fase 5: entrega de fotos a clientes
+- [ ] Fase 6: seguimiento por folio
+
+Decisiones de arquitectura (ADR): [docs/decisiones/](docs/decisiones/).
